@@ -61,3 +61,23 @@ Mô hình sau khi huấn luyện chuyển sang dạng onnx để inference, sử
 python src/utils/export_swinv2_onnx.py
 python src/utils/export_tiny_onnx.py
 ```
+
+## 5. Cấu trúc project
+```css
+├── data/
+│   ├── raw/                
+│   ├── interim/            
+│   └── processed/          
+│
+├── src/
+│   ├── configs/            
+│   ├── data/               
+│   ├── evaluation/         
+│   ├── inference/          
+│   ├── models/             
+│   ├── training/           
+│   └── utils/              
+│
+├── README.md               # Tài liệu mô tả project
+└── requirements.txt        # Danh sách thư viện cần cài đặt
+```
