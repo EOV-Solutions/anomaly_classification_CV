@@ -1,0 +1,9 @@
+albumentations
+numpy
+opencv-python
+scikit-learn
+torch
+torchaudio
+torchvision
+tqdm
+matplotlib
